@@ -1,0 +1,27 @@
+{
+  "name": "pro3",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/akared45/test#readme",
+  "bugs": {
+    "url": "https://github.com/akared45/test/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akared45/test.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "setup": "npm install && cd FE_P3 && npm install && cd ../BE_P3 && npm install",
+    "dev": "npx concurrently \"npm run dev-fe\" \"npm run dev-be\"",
+    "dev-fe": "cd FE_P3 && npm run dev",
+    "dev-be": "cd BE_P3 && npm start",
+    "seed": "cd BE_P3 && (npm run seed || npm run seed:dev)"
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.0"
+  }
+}
